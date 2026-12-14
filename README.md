@@ -6,6 +6,7 @@ Measurements and write-ups from a Framework Desktop (AMD Ryzen AI Max+ 395, "Str
 
 | Date | Post | Topics |
 |---|---|---|
+| 2026-12-14 | [Cohere Transcribe 2.0: the best local French transcriber I have measured](posts/2026-12-14-cohere-transcribe-2.md) | Cohere Transcribe 2.0 on ROCm (transformers), FLEURS fr WER, silence, a 39-min meeting in 13 s, vs whisper, Nemotron 3.5 Transcribe, MAI-Transcribe-2 |
 | 2026-12-05 | [Qwen4-35B-A3B: which build, how to turn thinking off, how fast](posts/2026-12-05-qwen4-35b-a3b.md) | Qwen4-35B-A3B, llama.cpp b13006, MTP, DFlash2, Gufo 0.40, Halogen 0.22 and 0.23 (now my default), `reasoning_effort` traps, vs Ornith 1.5 and Flash-Next on Halogen |
 | 2026-11-26 | [AMD Loom vs llama.cpp Vulkan: twice the prefill, no faster decode](posts/2026-11-26-loom-vs-llamacpp.md) | Loom 0.2.0, llama.cpp b11344, DFlash and MTP drafts, Ornith 1.5 35B |
 | 2026-11-24 | [Local French text-to-speech: which models can read a number?](posts/2026-11-24-french-tts-numbers.md) | Phonon, ZONOS3-Mini, Qwen3-TTS, Fish S2 Pro, Piper, Pocket TTS, NeuTTS, MOSS-TTS, whisper as a referee |
